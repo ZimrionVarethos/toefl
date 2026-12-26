@@ -1,0 +1,43 @@
+{
+  "name": "toefl-500",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "check": "tsc --noEmit",
+    "test": "tsx scripts/check.ts",
+    "seed": "tsx --env-file=.env.local scripts/seed.ts",
+    "migrate": "tsx --env-file=.env.local scripts/migrate.ts",
+    "browser": "tsx scripts/browser.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5",
+    "@radix-ui/react-slot": "^1",
+    "@supabase/ssr": "latest",
+    "@supabase/supabase-js": "^2",
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "latest",
+    "next": "^16",
+    "react": "^19",
+    "react-dom": "^19",
+    "recharts": "^3",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "latest",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16",
+    "playwright": "^1",
+    "postgres": "^3.4.12",
+    "prettier": "^3",
+    "tailwindcss": "^4",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}

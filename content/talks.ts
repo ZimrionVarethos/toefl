@@ -1,0 +1,30 @@
+export const talks = `How can I reserve a study room? / Use the library website. The front desk only handles returns now. / Can six of us meet tonight? / The large room is taken, but the media room seats eight. Bring your student card to unlock it.|Booking study space|the library website|a student card|the front desk|a return slip
+I need advice about my biology poster. / Replace the table with a graph. Your numbers are fine, but the trends are hard to see. / Should I change the title? / Keep it. Bring a draft on Friday so we can review the graph.|Improving a science poster|a graph|a draft|a new title|a microscope
+How do seeds reach isolated islands? Consider the coconut. Its thick husk contains air spaces that allow it to float. Ocean currents carry the fruit over long distances. The hard shell protects the developing seed from damage. Wind is less effective for such heavy fruit.|Seed dispersal by sea|air spaces|the hard shell|strong winds|a thin leaf
+Today we examine how archives protect old letters. Sunlight can fade ink, so staff store papers inside opaque boxes. Moisture poses another threat because mold grows in damp rooms. A humidity sensor alerts staff when the air becomes too moist.|Preserving letters|opaque boxes|a humidity sensor|glass shelves|a reading lamp
+What makes a city warmer at night? Dark pavement absorbs energy during the day and releases it slowly after sunset. Trees can reduce daytime heating by casting shade. Researchers use thermal cameras to locate unusually warm blocks before planning new plantings.|Urban heating|dark pavement|thermal cameras|street signs|parking meters
+My scholarship form is incomplete. / You need a letter from your adviser. A grade report alone is no longer enough. / Must I bring a paper copy? / No, submit everything through the student portal before noon on Friday.|Completing a scholarship application|an adviser letter|the student portal|a grade report alone|the campus mailbox
+I missed the geology field trip. Can I write an essay instead? / You'll need to examine the rock collection in the lab. / What should I submit? / Draw a labeled sketch of each sample. An essay wouldn't show your observation skills.|Making up a field trip|the rock collection|labeled sketches|a textbook chapter|an essay
+Our topic is the movement of sand dunes. Wind lifts loose grains on the exposed side. These grains fall on the sheltered side, shifting the crest over time. Where roots bind the sand, movement slows. Aerial photographs reveal the change in position across years.|Dune movement|wind|plant roots|waves|bird tracks
+Today we look at how potters estimate firing temperatures in historic kilns. The color of clay alone can mislead us because minerals differ. Instead, specialists study crystal structures that change under heat. They compare ancient fragments with modern samples fired at known temperatures.|Estimating kiln temperatures|crystal structures|modern samples|clay color alone|wooden tools
+In shallow ponds, oxygen levels often change over a day. In sunlight, algae release oxygen through photosynthesis. At night this production stops, while respiration continues to consume oxygen. A small electronic probe can record the decline without disturbing the water.|Daily oxygen cycles|algae|an electronic probe|stones|a fishing net
+I'm changing my class schedule. Should I drop chemistry now? / Wait until you have written permission from the new instructor. / And then? / Send the change form to the registrar. Your old instructor cannot update the central record.|Changing a course|written permission|the registrar|a fee receipt|the old instructor
+We're organizing a campus concert. Can we use the lawn? / Construction starts there tomorrow. The auditorium is free. / How do we confirm? / Send a seating plan today. We already have the equipment list, so don't send it twice.|Finding a concert venue|the auditorium|a seating plan|the lawn|an equipment list
+Consider how cave formations grow. Rainwater picks up dissolved minerals on its way through rock. When drops enter a cave, some carbon dioxide escapes. This allows a mineral deposit to form. Repeated deposits build a hanging structure. Scientists use thin layers to study earlier climates.|Cave deposits|rainwater|thin layers|dry winds|animal tracks
+Early coastal navigators used more than stars. Long ocean swells provided a steady direction even when clouds hid the sky. As waves approached islands, their patterns changed. Experienced sailors recognized these changes and sometimes used the flight paths of birds to confirm the presence of land.|Navigation at sea|ocean swells|bird flight paths|street maps|engine sounds
+Our final example concerns the recovery of faded manuscripts. Different inks reflect light differently. Researchers photograph a page under several wavelengths, then combine selected images. A computer highlights faint marks that are nearly invisible to readers. The original page remains untouched during this process.|Recovering faded text|several wavelengths|a computer|a new ink coating|an eraser`
+export const cues = `Where should the student make the reservation?|What opens the room?
+What would make the trends clearer?|What should the student bring on Friday?
+What helps the fruit float?|What prevents damage?
+What blocks sunlight?|What detects excess moisture?
+What releases heat after sunset?|What helps locate hot areas?
+What additional document is required?|Where should the documents be sent?
+What must the student examine?|What should the student produce?
+What lifts the grains?|What slows movement?
+What indicates exposure to heat?|What provides a reference for comparison?
+What releases oxygen in daylight?|What measures the change?
+What is needed before dropping the course?|Who should receive the form?
+Which venue is available?|What must the organizers send?
+What transports the dissolved material?|What provides evidence of past climates?
+What indicated direction under cloudy skies?|What helped confirm nearby land?
+What is used when photographing a page?|What highlights the faint marks?`
